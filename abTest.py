@@ -37,7 +37,8 @@ def Graph():
 if __name__ == "__main__":
 
     # run each test for amount of tests
-    for i in range(NUM_TESTS_EACH):
+    i = 30
+    while True:
 
         os.environ["TESTNUMBER"] = str(i)
 
@@ -56,6 +57,8 @@ if __name__ == "__main__":
 
         p.start()
         p.join()
+
+        i += 1
 
     # graph data
     Graph()

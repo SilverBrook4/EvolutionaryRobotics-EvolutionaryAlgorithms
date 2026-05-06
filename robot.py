@@ -485,7 +485,7 @@ class ROBOT:
             groundPenalty = 1.0 / (1.0 + timeTouchingGround * 100)
             rotationPenalty = negativeRotation * 50
             groundBallPenalty = timeBallSpendsOnGround * 50
-    
+
             contactScore = (palmContact + contactL + contactR + contactT) * joinedContact
             fitness = (100.0 / (1.0 / (1.0 + contactScore))) * groundPenalty
             fitness += closingMotion * 5000
