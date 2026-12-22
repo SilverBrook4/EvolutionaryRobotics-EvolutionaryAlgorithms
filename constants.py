@@ -10,9 +10,9 @@ TEST_NUMBER = os.environ.get("TESTNUMBER")
 #----------------------------------------------------
 
 # Set Evolution Values
-NUMBER_OF_GENERATIONS = 500 # the number of generations that will be evolved
+NUMBER_OF_GENERATIONS = 2 # the number of generations that will be evolved
 
-POPULATION_SIZE = 40 # number of nn's in a population
+POPULATION_SIZE = 2 # number of nn's in a population
 #----------------------------------------------------
 
 # Set Simulation Values
@@ -43,9 +43,9 @@ elif TEST == "B":
 
 else:
 
-    INCLUDE_JOINT_SENSORS = False
+    INCLUDE_JOINT_SENSORS = True
 
-    NUM_SENSOR_NEURONS = 13 # number of sensor neurons
+    NUM_SENSOR_NEURONS = 30 # number of sensor neurons
 
 NUM_HIDDEN_NEURONS = 7 # number of hidden neurons
 

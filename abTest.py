@@ -10,8 +10,8 @@ NUM_TESTS_EACH = 2
 
 def Graph():
 
-    a_files = glob.glob("data//data_A*.npy")
-    b_files = glob.glob("data//data_B*.npy")
+    a_files = glob.glob("data2//data_A*.npy")
+    b_files = glob.glob("data2//data_B*.npy")
 
     i = 0
     for file in a_files:
